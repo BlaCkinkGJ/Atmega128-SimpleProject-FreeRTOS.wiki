@@ -15,3 +15,19 @@ In this example, I use the PL2303HX USB to TTL converter module.
 I recommend the [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/) to communicate with ATMega128 by serial. I think [this site](https://www.techwalla.com/articles/how-to-send-a-serial-command-line) can help you to set up the communication between Putty and ATMega128 machine. If you connect correctly, then you can see the image like below.
 
 ![Putty image](https://github.com/BlaCkinkGJ/Atmega128-SimpleProject-FreeRTOS/blob/master/Video/serial.gif)
+
+## Interrupt and Message Queue Example(tags: msg_queue)
+
+This shows how to use the interrupt in ATMega128 with FreeRTOS. Most important things in this repository are below code.
+
+```c
+ISR(USART_RX_VECT){
+    BaseType_t xHigherPriorityTaskWoken = pdTRUE;
+    xQueueSendFromISR(usart_interrupt_queue,
+                      (const void *) &USART_UDR,
+                      &xHigherPriorityTaskWoken);
+    if (xHigherPriorityTaskWoken)
+        taskYIELD();
+}
+```
+You need to significantly analyze this part to fully understand this feature.
