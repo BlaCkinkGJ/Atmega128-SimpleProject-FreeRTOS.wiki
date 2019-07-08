@@ -30,4 +30,4 @@ ISR(USART_RX_VECT){
         taskYIELD();
 }
 ```
-You need to significantly analyze this part to fully understand this feature.
+You need to attentively analyze this part to fully understand this feature.
