@@ -2,7 +2,7 @@
 
 This uses PD0 and PD1. One blinks every 500ms and the other blinks every 1s program. When you run this program. You have to add the driver folder to your project properties include setting!
 
-![LED Test Video](https://github.com/BlaCkinkGJ/Atmega128-SimpleProject-FreeRTOS/blob/master/Video/LED_test.gif)
+<img src="https://github.com/BlaCkinkGJ/Atmega128-SimpleProject-FreeRTOS/blob/master/Video/LED_test.gif" width=50%>
 
 ## USART Example(tags: USART_example)
 
@@ -34,6 +34,10 @@ You need to analyze attentively this part to fully understand this feature.
 
 ## D Flip Flop example(tags: D-FF_example)
 
-This is the example of how to use the D-FF_example. I was made this program using D Flip Flop which model name is 74HC573N. This program uses PD0 to PD5. PD0 and PD1 use for set data. PD4 uses as a timer which makes to execute the D-Flip Flop. And PD5 uses to supply power. As a result, this runs like below video. (I set the timer to wake every 5000 system tick)
+<img src="https://media.rs-online.com/t_large/F1697576-01.jpg" width=25%>
 
-![D Flip Flop](https://raw.githubusercontent.com/BlaCkinkGJ/Atmega128-SimpleProject-FreeRTOS/master/Video/FLIP_test.gif)
+This is the example of how to use the D-FF_example. I was made this program using D Flip Flop which model name is 74HC573N(above image). This program uses PD0 to PD5. PD0 and PD1 use for set data. PD4 uses as a timer which makes to execute the D-Flip Flop. And PD5 uses to supply power. As a result, schematic for this program is like below image and program executes is like below video. (I set the timer to wake every 5000 system tick)
+
+<img src="https://raw.githubusercontent.com/BlaCkinkGJ/Atmega128-SimpleProject-FreeRTOS/master/Video/schematic.PNG" width=50%>
+
+<img src="https://raw.githubusercontent.com/BlaCkinkGJ/Atmega128-SimpleProject-FreeRTOS/master/Video/FLIP_test.gif" width=50%>
